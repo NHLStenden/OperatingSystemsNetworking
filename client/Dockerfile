@@ -1,5 +1,4 @@
-FROM debian:latest
-
+FROM debian:bookworm
 
 # Update repositories
 RUN apt update
