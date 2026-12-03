@@ -31,9 +31,6 @@ services:
     working_dir: /app
     volumes:
       - type: bind
-        source: ./mariadb-data
-        target: /var/lib/mysql
-      - type: bind
         source: ./src/server
         target: /app
     ports:
@@ -42,7 +39,6 @@ services:
       - 3306
     environment:
       MARIADB_ROOT_PASSWORD: test1234!
-
 
 networks:
   opsnetw:
