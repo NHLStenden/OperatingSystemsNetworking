@@ -1,7 +1,7 @@
 FROM debian:bookworm
 
 # Update repositories
-RUN apt update && apt upgrade
+RUN apt update && apt upgrade -y
 
 # Install 'ps' and 'sudo' command and manuals, some networking and file editing/info tools and auto completion
 RUN apt install -y procps sudo man default-mysql-client iputils-ping traceroute file nano bash-completion
